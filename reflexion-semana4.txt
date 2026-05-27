@@ -1,0 +1,3 @@
+Porque cuando una comunidad crea sus propias herramientas tecnológicas, deja de ser solo usuaria y se convierte en protagonista de las soluciones a sus propios problemas. Tecnologías abiertas como Node.js permiten que más personas aprendan, colaboren y adapten la tecnología a su realidad, sin depender completamente de grandes empresas o de recursos inaccesibles.
+
+Además, construir desde lo abierto fortalece la autonomía, el conocimiento compartido y la innovación colectiva. No se trata solo de programar aplicaciones, sino de crear oportunidades, reducir brechas y demostrar que la tecnología también puede nacer desde los barrios, las organizaciones y las iniciativas ciudadanas, con propósito social y sentido humano.
